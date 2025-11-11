@@ -1,0 +1,276 @@
+@font-face {
+  font-family: "UniversLTsd-light";
+  src: url(./Assets/UniversLTStd-Light.woff2);
+}
+@font-face {
+  font-family: "UniversLTsd-light-Con";
+  src: url(./Assets/UniversLTStd-LightCn.woff2);
+}
+@font-face {
+  font-family: "Interstate BlackCompressed";
+  src: url(./Assets/Interstate\ BlackCompressed.woff2);
+}
+@font-face {
+  font-family: "Interstate BlackCondensed";
+  src: url(./Assets/Interstate\ BlackCondensed.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "UniversLTsd-light";
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.title-container {
+  display: flex;
+  background-color: #f8a65c;
+  border-radius: 20px 20px 0 0;
+  justify-content: center;
+  padding-left: 1vw;
+  padding-right: 1dvw;
+}
+
+.logo {
+  justify-content: left;
+  width: 350px;
+  height: 200px;
+  margin-right: 5dvh;
+}
+
+.title {
+  font-family: "Interstate BlackCondensed";
+  color: #fcfcfc;
+  justify-content: right;
+  margin-top: 5rem;
+  font-size: 3.5vw;
+}
+
+.results {
+  display: absolute;
+  background-color: #f8a65c;
+  border-radius: 0px 0px 20px 20px;
+  justify-content: center;
+  padding-left: 1vw;
+  padding-right: 1dvw;
+  padding-top: 1dvw;
+  padding-bottom: 1dvw;
+}
+
+.reuslt-paragraph {
+  font-family: "UniversLTsd-light-Con";
+  font-size: large;
+}
+
+.forms-container {
+  background-color: #d6d7d8;
+}
+
+.forms-container1 {
+  display: flex;
+  justify-items: center;
+}
+.forms-container2 {
+  display: flex;
+  justify-items: center;
+  margin-left: 15vw;
+}
+
+.hour-form {
+  justify-content: center;
+  margin: 1.5rem;
+  margin-left: 5rem;
+}
+
+.cost-form {
+  justify-content: center;
+  margin: 1.5rem;
+  margin-left: 5rem;
+}
+
+.select-menu {
+  padding-top: 1rem;
+  justify-content: center;
+  margin: 1.5rem;
+}
+
+.inpt {
+  height: 2rem;
+  border-radius: 15px;
+  background-color: #c4c5c6;
+  font-family: "UniversLTsd-light";
+  text-align: center;
+  font-size: larger;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.form-title {
+  font-family: "Interstate BlackCondensed";
+  color: #53565a;
+}
+
+.instruction-price-hr,
+.instruction-amnt-hr {
+  font-family: "UniversLTsd-light-Con";
+  font-size: small;
+  color: #53565a;
+  margin-bottom: 5px;
+}
+/*This are the dropdown menus*/
+
+.main-selector-container {
+  padding: 2.5vw;
+}
+.select-container {
+  justify-content: center;
+  padding: 2.5vw;
+  margin-left: 2.5vw;
+}
+.select-container2,
+.select-container3 {
+  justify-content: center;
+  padding: 2.5vw;
+}
+.curso-inst {
+  display: flex;
+  margin-top: none;
+}
+
+.select-body {
+  position: relative;
+  width: 170px;
+  height: 40px;
+  margin: 5px 0 20px 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+}
+
+.select-body select {
+  height: 100%;
+  width: 100%;
+  font-family: "UniversLTsd-light-Con";
+  font-size: medium;
+  color: #53565a;
+  background: #c4c5c6;
+  border-radius: 15px;
+  border: none;
+  appearance: none;
+  padding: 0 30px 0 10px;
+}
+
+.select-container label,
+.select-container2 label,
+.select-container3 label {
+  font-family: "UniversLTsd-light-Con";
+  font-size: small;
+  color: #53565a;
+}
+
+.select-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.select-icon i {
+  font-size: 20px;
+  color: #53565a;
+}
+
+option {
+  background-color: #c4c5c6;
+}
+
+/*This are the buttons*/
+.buttons {
+  justify-content: center;
+  padding: 1vw;
+  display: flex;
+}
+.btn-container {
+  padding: 1vw;
+}
+
+.clear {
+  width: 200px;
+  height: 50px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  font-family: "Interstate BlackCondensed";
+  font-size: 1.5rem;
+  color: #53565a;
+  background: #c4c5c6;
+}
+
+.clear:hover {
+  color: #53565a;
+  background: #797b7e;
+  transition: 0.2s linear 0.1s;
+}
+
+.Calculate {
+  width: 200px;
+  height: 50px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  font-family: "Interstate BlackCondensed";
+  font-size: 1.5rem;
+  color: #53565a;
+  background: #c4c5c6;
+}
+
+.Calculate:hover {
+  color: #53565a;
+  background: #a7bdb1;
+  transition: 0.2s linear 0.1s;
+}
+/*Results*/
+.result-title {
+  display: flex;
+  font-family: "Interstate BlackCondensed";
+  font-size: 3.5vw;
+  color: #fcfcfc;
+}
+
+.reuslt-total,
+.result-week,
+.result-forthnight,
+.result-month,
+.course-weeks,
+.rslt-mo {
+  font-family: "Interstate BlackCondensed";
+  font-size: 1.5vw;
+  color: #53565a;
+  position: relative;
+}
+
+/*Footer*/
+.ftr {
+  font-family: "UniversLTsd-light-Con";
+  font-size: small;
+  color: #53565a;
+  padding-left: 24rem;
+  padding-right: 24rem;
+}
+
+.p-container {
+  padding: 0.5vh;
+}
