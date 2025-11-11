@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Calculadora de Presupuestos</title>
+    <!--This were added to link the style and mediaqueries files to the website-->
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="media.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="tool">
+            <div class="title-container">
+                <img src="./Assets/LC_LOGOTIPO FULL COLOR.png" 
+                alt="Language Corner logo"
+                class="logo"
+                >
+                <h1 class="title">Calculadora de Presupuestos</h1>
+            </div>
+            <div class="forms-container">
+                <div class="forms-container1">
+                    <!--This is where the language dropdown should be-->
+                    <div id="main-selector-container">
+                        <div class="select-container">
+                            <h3 class="form-title">Curso</h3>
+                            <label class="curso-inst" for="select-curso">Seleccionar curso</label>
+                            <div id="select-curso-container" class="select-body">
+                                <select name="curso" id="select-curso">
+                                    <option class="option-list" value="">Seleccione un curso</option>
+                                    <option class="option-list" id="Ing-Gen" value="Inglés General">Inglés General</option>
+                                    <option class="option-list" id="Ing-Neg" value="Inglés de Negocios">Inglés de Negocios</option>
+                                    <option class="option-list" id="Ing-ESP" value="Inglés de especialidades">Inglés de especialidades</option>
+                                    <option class="option-list" id="Esp-Gen" value="Español General">Español General</option>
+                                    <option class="option-list" id="Esp-Neg" value="Español de Negocios">Español de Negocios</option>
+                                    <option class="option-list" id="Esp-ESP" value="Español de especialidades">Español de especialidades</option>
+                                    <option class="option-list" id="Fra-Gen" value="Italiano General">Italiano General</option>
+                                    <option class="option-list" id="Ita-Gen" value="Francés General">Francés General</option>
+                                    <option class="option-list" id="Ale-Gen" value="Alemán General">Alemán General</option>
+                                </select>
+                                <div class="select-icon">
+                                    <i class="fas fa-angle-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--This is where the dropdown ends-->
+                    <div class="cost-form">
+                        <form id="cst-hr">
+                            <h3 class="form-title">Costo por hora</h3>
+                            <p class="instruction-price-hr" id="inst-pr-hr">Colocar costo por hora</p>
+                             <input class="inpt" id="costo-hr" type="number">
+                        </form>
+                    </div>
+                    <div class="hour-form">
+                        <form id="hrs">
+                            <h3 class="form-title">Horas totales del curso</h3>
+                            <p class="instruction-amnt-hr" id="inst-amnt-hr">Colocar cantidad de horas</p>
+                            <input class="inpt" id="amnt-hrs" type="number">
+                         </form>
+                    </div>
+                </div>
+                <div class="forms-container2">
+                    <!--This is where days dropdown should be-->
+                     <div id="main-selector-container">
+                        <div class="select-container2">
+                            <h3 class="form-title">Horas x Semana</h3>
+                            <label class="curso-inst" for="select-dias">Seleccionar días por semana</label>
+                            <div id="select-dias-container" class="select-body">
+                                <select name="dias" id="select-dias">
+                                    <option class="option-list" value="">Cantidad de días</option>
+                                    <option class="option-list" id="D-1" value="1">1</option>
+                                    <option class="option-list" id="D-2" value="2">2</option>
+                                    <option class="option-list" id="D-3" value="3">3</option>
+                                    <option class="option-list" id="D-4" value="4">4</option>
+                                    <option class="option-list" id="D-5" value="5">5</option>
+                                    <option class="option-list" id="D-6" value="6">6</option>
+                                    <option class="option-list" id="D-7" value="7">7</option>
+                                </select>
+                                <div class="select-icon">
+                                    <i class="fas fa-angle-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--This is where the dropdown ends-->
+                    <!--This is where the discount dropdown should be-->
+                    <div id="main-selector-container">
+                        <div class="select-container3">
+                            <h3 class="form-title">Descuento</h3>
+                            <label class="curso-inst" for="select-desc">Seleccionar descuento</label>
+                            <div id="select-desc-container" class="select-body">
+                                <select name="descuento" id="select-desc">
+                                    <option class="option-list" value="0">Descuento autorizado</option>
+                                    <option class="option-list" value="0">0%</option>
+                                    <option class="option-list" id="D-1" value="0.05">5%</option>
+                                    <option class="option-list" id="D-2" value="0.10">10%</option>
+                                    <option class="option-list" id="D-3" value="0.15">15%</option>
+                                    <option class="option-list" id="D-4" value="0.20">20%</option>
+                                    <option class="option-list" id="D-5" value="0.25">20%</option>
+                                    <option class="option-list" id="D-6" value="0.30">30%</option>
+                                    <option class="option-list" id="D-7" value="0.35">35%</option>
+                                    <option class="option-list" id="D-7" value="0.40">40%</option>
+                                    <option class="option-list" id="D-7" value="0.45">45%</option>
+                                    <option class="option-list" id="D-7" value="0.50">50%</option>
+                                </select>
+                                <div class="select-icon">
+                                    <i class="fas fa-angle-down"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                     <!--This is where the dropdown ends-->
+                </div>
+                <div class="buttons">
+                    <div class="btn-container">
+                        <button class="clear" id="clr" onclick="clearfields()">Borrar todo</button>
+                    </div>
+                    <div class="btn-container">
+                        <button class="Calculate" id="clc" onclick="Calculate()">Calcular</button>
+                    </div>  
+                </div>
+            </div>
+            <div class="results">
+                <h1 class="result-title" id="rslt-tit"></h1><br/>
+                <div class="p-container">
+                    <p class="reuslt-paragraph" id="txt1"><p class="reuslt-total" id="rslt-ttl"></p>
+                    <p class="reuslt-paragraph" id="mnt-dsc"></p>
+                </div>
+                <div class="p-container">
+                    <p class="reuslt-paragraph" id="txt2"><p class="result-week" id="rslt-wk"></p></p>
+                </div>
+                <div class="p-container">
+                    <p class="reuslt-paragraph" id="txt3"><p class="result-forthnight" id="rslt-ftnt"></p></p>
+                </div>
+                <div class="p-container">
+                    <p class="reuslt-paragraph" id="txt4"><p class="result-month" id="rslt-mo"></p></p>
+                </div>
+                 <p class="mentiond-disc" id="dscnt"><!--only if discount is added--></p>
+                 <p class="rslt-mo" id="dscnt-ttl"><!--only if discount is added--></p>
+                <div class="p-container">
+                    <p class="reuslt-paragraph" id="txt5"><p class="course-weeks" id="rslt-co-wk"></p>
+                </p>
+                </div> 
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p class="footer"><li><a class="ftr">Copyright &#169; 2025 Jorge Edson Jair Arenzana Fitch All rights reserved</a></li></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
