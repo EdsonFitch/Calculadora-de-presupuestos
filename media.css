@@ -1,0 +1,95 @@
+@media screen and (max-width: 1440px) {
+  .container {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .container {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    flex-wrap: wrap;
+  }
+
+  .ftr {
+    padding-left: 20rem;
+    padding-right: 20rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .logo {
+    width: 150px;
+    height: 100px;
+  }
+  .title-container {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+
+    padding-top: 1vw;
+  }
+  .title {
+    justify-content: center;
+    margin-top: 10vw;
+    padding-bottom: 2vw;
+  }
+  .container {
+    display: block;
+  }
+  .forms-container {
+    display: block;
+    justify-content: center;
+    justify-items: center;
+    padding: 0;
+    margin: 0;
+  }
+  .main-selector-container {
+    padding: 0;
+  }
+  .select-container {
+    justify-content: center;
+    padding: 1.5vw;
+    margin-left: 0;
+  }
+  .forms-container1,
+  .forms-container2 {
+    display: block;
+    justify-items: center;
+    margin-left: 0;
+  }
+  .buttons {
+    justify-content: space-between;
+    display: flex;
+  }
+  .clear {
+    width: 150px;
+    height: 25px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: "Interstate BlackCondensed";
+    font-size: 1.5rem;
+    color: #53565a;
+    background: #c4c5c6;
+  }
+  .Calculate {
+    width: 150px;
+    height: 25px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: "Interstate BlackCondensed";
+    font-size: 1.5rem;
+    color: #53565a;
+    background: #c4c5c6;
+  }
+  .ftr {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
